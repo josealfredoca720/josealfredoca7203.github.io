@@ -1,0 +1,124 @@
+/* Reset general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #ff6b6b;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+/* Contenedor principal */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Grid de Comidas (Responsive) */
+.food-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    width: 280px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover; /* Esto evita que la imagen se estire feo */
+}
+
+.card h3 {
+    margin: 15px 0 5px;
+}
+
+.card p {
+    color: #666;
+    padding-bottom: 20px;
+}
+
+/* Solución al Ranking */
+.ranking-section {
+    text-align: center;
+}
+
+.styled-list {
+    display: inline-block; /* Permite que el contenedor se ajuste al texto */
+    text-align: left;     /* Alinea el texto y números a la izquierda */
+    list-style-position: inside; /* Mantiene el número pegado al texto al centrar */
+    margin: 20px 0;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.styled-list li {
+    margin-bottom: 10px;
+}
+
+/* Botón con cambio de color */
+.cta-container {
+    margin-top: 30px;
+}
+
+.btn-main {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-main:hover {
+    background-color: #2e7d32; /* Verde más oscuro al pasar el mouse */
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Media Query para celulares */
+@media (max-width: 600px) {
+    .card {
+        width: 100%;
+    }
+}
